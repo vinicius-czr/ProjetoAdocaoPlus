@@ -142,4 +142,4 @@ Exibe o menu principal do sistema e chama as funções conforme a escolha do usu
 Este sistema foi desenvolvido para ser prático, funcional e fácil de manter.  
 O README pode ser usado como documentação oficial do projeto.
 
-Se quiser gerar automaticamente este README como arquivo, ou convertê-lo em PDF, é só pedir!
+
